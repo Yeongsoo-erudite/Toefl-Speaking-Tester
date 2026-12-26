@@ -1,0 +1,348 @@
+@city|도시와 통근|You have agreed to take part in a research study about city life. The interviewer will ask you some questions.|비교 구도(도시 대 교외, 버스 대 지하철)를 먼저 정하면 이유가 저절로 나옵니다.
++it takes me about N minutes door to door|문 앞에서 문 앞까지 N분 걸린다
++the upside is that / the downside is that|좋은 점은 / 아쉬운 점은
++within walking distance|걸어갈 수 있는 거리에
+?경험|How do you usually travel to work or school, and how long does it take?|보통 어떻게 통근·통학하고 얼마나 걸리나요?|subway → 50 min door to door → podcast → seat after transfer
+답|I usually take the subway to work, and it takes me about fifty minutes door to door.
+이유|I chose the subway mainly because it's predictable, so I almost never have to worry about traffic.
+구체|My trip has two parts.
+구체|The first twenty minutes are pretty crowded, so I just stand there and listen to a podcast.
+구체|But after I transfer, I can usually find a seat, and that's when I review my English or read the news.
+구체|By the time I get to the office, I've already done something useful, and I feel awake.
+마무리|So even though fifty minutes sounds long, I don't really mind it, because it's basically the only quiet time I have to myself all day.
+?감정|How do you feel when you spend time in a very crowded place? Why?|아주 붐비는 곳에 있으면 어떤 기분이 드나요? 이유는?|depends on the reason → concert: energy → rush hour: drained → escape
+답|Honestly, it depends on why I'm there.
+이유|If I chose to be in a crowd, like at a concert or a street festival, I actually enjoy it, because everyone is excited about the same thing and that energy is contagious.
+구체|But if it's something like rush hour, I feel drained pretty quickly.
+구체|For example, last Friday I was stuck on a packed train for half an hour, and by the time I got off, I was too tired to meet my friend for dinner.
+구체|These days, I try to leave the office a little later to avoid that.
+마무리|So for me, crowds are fine when they're part of the fun, but not when they're just in my way.
+?의견|Some people say that living in a big city is better for young people than living in a small town. Do you agree?|젊은이에게는 소도시보다 대도시가 낫다는 말에 동의하나요?|agree → jobs → meet people → cost is a downside → early career
+답|I agree, at least for people who are just starting their careers.
+이유|The biggest reason is opportunity.
+구체|In a big city, there are simply more companies, so if your first job isn't a good fit, you can find another one without moving.
+구체|On top of that, you meet people from very different backgrounds.
+구체|When I moved to the city after college, I joined a weekend study group, and one of the members later told me about the job I have now.
+구체|That probably wouldn't have happened in my hometown.
+양보|Of course, the downside is that rent is really expensive.
+마무리|But when you're young, I think the connections and experience you gain are worth the extra cost.
+?제안|Do you think cities should limit the number of cars downtown? Why or why not?|도심 차량 수를 제한해야 할까요?|yes → cleaner, safer → street closed on weekends → buses first
+답|Yes, I think cities should limit cars downtown, as long as people have a good alternative.
+이유|Fewer cars would mean cleaner air and safer streets, and that makes the area more pleasant for everyone.
+구체|For instance, there's a street near my office that is closed to cars on weekends.
+구체|At first, shop owners were worried, but now it's full of families and people sitting outside, and the cafés are busier than before.
+양보|That said, I don't think a limit works by itself.
+구체|If buses and trains are slow or crowded, people will just get frustrated.
+마무리|So in my opinion, the city should improve public transportation first, and then gradually reduce the number of cars.
+@tech|기술과 스마트폰|You have volunteered for a study about how people use technology. A researcher will ask you some questions.|장점만 말하지 말고 '그래서 나는 이렇게 조절한다'까지 말하면 내용이 깊어집니다.
++I rely on A for B|B를 A에 의존한다
++I catch myself -ing|나도 모르게 ~하고 있다
++set limits on|~에 제한을 두다
+?경험|What piece of technology do you use most often, and what do you use it for?|가장 자주 쓰는 기술 기기는 무엇이고 어디에 쓰나요?|phone → calendar → pay, maps → forgot it once
+답|The device I use most is definitely my smartphone, and I rely on it for almost everything.
+구체|In the morning, I check my calendar and the weather while I'm getting ready.
+구체|Then during the day, I use it to message my coworkers, pay for lunch, and look up directions.
+이유|What I like most is that it replaces so many things I used to carry, like a wallet, a notebook, and a camera.
+구체|I realized how much I depend on it last month, when I left it at home by accident.
+구체|I couldn't even remember my best friend's phone number.
+마무리|So it's incredibly convenient, but that day also reminded me that I should write down important things somewhere else, too.
+?감정|How do you feel when you can't use your phone for several hours?|몇 시간 동안 휴대폰을 못 쓰면 어떤 기분인가요?|nervous first → relaxed later → hiking trip → better talk
+답|At first, I feel a little nervous, but after a while I actually feel relaxed.
+이유|The nervous part comes from work, because I keep thinking that someone might be trying to reach me.
+구체|But once I accept that I can't do anything about it, my mind slows down.
+구체|A good example is a hiking trip I took last fall.
+구체|There was no signal on the mountain, so for about four hours my friends and I just talked and looked at the scenery.
+구체|It was one of the best conversations we've had in years.
+마무리|So now, I try to put my phone in another room for an hour every evening, and I usually sleep better when I do that.
+?의견|Do you think technology has made communication between people better or worse?|기술이 사람 사이의 소통을 좋게 만들었나요, 나쁘게 만들었나요?|better overall → distance → sister abroad → but at dinner → tool
+답|Overall, I think technology has made communication better, mainly because distance doesn't matter as much anymore.
+구체|My sister lives overseas, and twenty years ago, we probably would have talked once a month.
+구체|Now we have a video call every Sunday, and she sends me pictures of her kids almost every day.
+구체|I feel like I'm still part of her life.
+양보|On the other hand, I do see a problem when people are in the same room.
+구체|Sometimes I go out to dinner with friends, and everyone is looking at a screen.
+마무리|So I would say technology is great for connecting people who are apart, but we need to put it away when we're actually together.
+?예측|Do you think artificial intelligence will change the way people work in the future? How?|인공지능이 앞으로 일하는 방식을 바꿀까요? 어떻게?|yes → routine tasks → meeting notes → judgment stays human → training
+답|Yes, I'm sure it will, and I think the biggest change will be in routine tasks.
+이유|A lot of office work is repetitive, like organizing data or writing summaries, and computers can already do that quickly.
+구체|In my team, for example, we used to spend an hour writing notes after every meeting.
+구체|Now a program creates a first draft, and we only need ten minutes to correct it.
+구체|That gives us more time to discuss ideas and solve problems.
+양보|However, I don't think it can replace human judgment, because someone still has to decide whether the result is right.
+마무리|So I believe people won't disappear from the workplace, but they will need training to use these tools well.
+@habits|일상 습관과 시간 관리|You are taking part in a short interview about daily routines and time management.|빈도 표현(usually, once a week)과 숫자를 넣으면 답이 바로 구체적으로 들립니다.
++I'm more of a morning person|나는 아침형에 가깝다
++get it out of the way|(하기 싫은 일을) 먼저 끝내 버리다
++stick to a schedule|일정을 꾸준히 지키다
+?경험|Can you describe what a typical weekday morning is like for you?|평일 아침은 보통 어떤 모습인가요?|6:30 → no phone → coffee, list → leave 7:30
+답|My weekday mornings are pretty simple, because I try to do the same things in the same order.
+구체|I get up at around six thirty, and the first thing I do is open the window and drink a glass of water.
+구체|After a quick shower, I make coffee and write down three things I want to finish that day.
+이유|That list is really important to me, because it keeps me from feeling lost when I get to work.
+구체|Then I have something light, usually toast or yogurt, and I leave home by seven thirty.
+마무리|It's not an exciting routine, but having a fixed order means I don't waste energy on small decisions, and I almost never run late.
+?감정|How do you feel when your plans suddenly change? Can you give an example?|계획이 갑자기 바뀌면 어떤 기분인가요? 예를 들어 주세요.|stressed but OK → cancelled trip → local museum → backup plan
+답|I usually feel a little stressed at first, because I like to know what's coming next.
+구체|But I've learned that a change of plans isn't always a bad thing.
+구체|For example, last spring I had planned a trip to the beach with two friends, and on the day we were leaving, there was a heavy storm.
+구체|I was really disappointed, but we decided to visit a small museum in our own city instead.
+구체|None of us had ever been there, and we ended up having a great time.
+마무리|Since then, I've tried to be more flexible, and when something is important, I always have a backup plan, just in case.
+?의견|Is it better to plan your free time carefully or to be spontaneous? Why?|여가를 꼼꼼히 계획하는 게 나을까요, 즉흥적인 게 나을까요?|plan lightly → otherwise scroll → one thing per weekend → room left
+답|I think it's better to plan at least a little, especially if you're busy.
+이유|The reason is that free time disappears very quickly when you don't have any plan.
+구체|I used to tell myself that I would just relax on Saturday, and then I'd spend the whole day on the couch looking at my phone.
+구체|By Sunday night, I felt like I had wasted the weekend.
+구체|So now I choose one main thing for each weekend, like seeing a friend or going for a long walk, and I leave the rest open.
+마무리|That way, I have something to look forward to, but I still have room to do whatever I feel like.
+?제안|Should employers allow workers to choose their own working hours? Why or why not?|직원이 근무 시간을 직접 정하게 해야 할까요?|yes, within limits → different energy → coworker with kids → core hours
+답|Yes, I think employers should give workers some choice, but with a few limits.
+이유|People have different lives and different energy levels, so one schedule can't be ideal for everybody.
+구체|I'm more of a morning person, so I do my best work before lunch.
+구체|But one of my coworkers has two young children, and she prefers to start at ten, after she takes them to school.
+구체|Since our company let her do that, she has been less stressed and more productive.
+양보|The only risk is that it becomes hard to schedule meetings.
+마무리|So I think the best solution is to have a few shared hours, maybe from ten to three, and let people decide the rest.
+@study|공부와 교육|You have agreed to be interviewed about learning and education.|학생 때 이야기와 지금(직장인) 이야기를 둘 다 준비하면 어떤 질문에도 예시가 나옵니다.
++learn by doing|직접 해 보며 배우다
++it finally clicked|드디어 이해가 됐다
++keep up with|(진도·흐름을) 따라가다
+?경험|Tell me about something you have learned recently. How did you learn it?|최근에 배운 것과 배운 방법을 말해 주세요.|spreadsheet formulas → videos → own budget → daily 15 min
+답|Recently, I learned how to use a spreadsheet program properly, and I mostly taught myself.
+이유|I decided to do it because I was wasting a lot of time at work adding up numbers by hand.
+구체|I started by watching short videos online, but I kept forgetting everything.
+구체|So I changed my approach and built a budget for my own household, because that was something I really needed.
+구체|Whenever I got stuck, I searched for just that one problem.
+구체|I spent about fifteen minutes on it every night, and after a month, it finally clicked.
+마무리|What I learned from this is that I remember things much better when I use them for something real.
+?감정|Did you enjoy studying in groups when you were a student? Why or why not?|학생 때 그룹 스터디를 좋아했나요?|yes, after studying alone → explaining → history class → small group
+답|Yes, I did, but only after I had studied the material by myself first.
+이유|What I liked most was explaining things to other people, because that showed me what I didn't really understand.
+구체|I remember preparing for a history exam in college with three classmates.
+구체|Each of us took one chapter and taught it to the others.
+구체|When it was my turn, I realized I couldn't explain why a certain event had happened, so I went back and read that part again.
+구체|That exact topic was on the exam.
+마무리|So I think group study is really effective, as long as the group is small and everyone actually comes prepared.
+?의견|Do you think online classes are as effective as classes in a real classroom?|온라인 수업이 대면 수업만큼 효과적일까요?|depends on goal → lectures online OK → pause, replay → discussion needs room
+답|I think it depends on what you're trying to learn.
+이유|For classes that are mostly lectures, online learning can be just as effective, or even better.
+구체|I took an accounting course online last year, and I loved being able to pause the video and listen to a difficult part again.
+구체|I also studied on the train, so I didn't have to find extra time.
+양보|However, for something like a language or a science lab, I think you need to be in the room with other people.
+구체|You need quick feedback, and it's hard to have a natural discussion on a screen.
+마무리|So for me, the best option would be a mix of both.
+?제안|Should all university students be required to take courses outside their major? Why?|모든 대학생이 전공 외 과목을 듣도록 해야 할까요?|yes → careers change → psychology class → few, own choice
+답|Yes, I believe they should, because most people don't know exactly what they'll need later in life.
+이유|Careers change all the time, and skills from another field can be surprisingly useful.
+구체|I studied business, but I had to take one psychology class, and I wasn't very happy about it.
+구체|It turned out to be the course I use the most today, because it taught me how people make decisions.
+구체|It really helps when I work with difficult clients.
+양보|I do understand that students are already busy and tuition is expensive.
+마무리|So I wouldn't require too many of these courses, maybe two or three, and I'd let students choose the subjects themselves.
+@work|일과 진로|You are being interviewed for a study about jobs and career choices.|회사 이름보다 '무슨 문제를 어떻게 해결했나'를 말하세요. 한 장면이면 충분합니다.
++be in charge of|~를 담당하다
++pay off|(노력이) 결실을 맺다
++a sense of accomplishment|성취감
+?경험|What kind of work do you do now, or what kind of work would you like to do?|지금 하는 일, 또는 하고 싶은 일은 무엇인가요?|office job → review reports → explain clearly → next: lead projects
+답|I work in an office, and my main job is to review reports and check whether the plans in them make sense.
+구체|On a normal day, I read a lot of documents, talk with people from other departments, and write short summaries for my manager.
+이유|What I enjoy most is taking something complicated and explaining it in a simple way.
+구체|For example, last month I turned a forty-page report into a single page, and my whole team used it in a meeting.
+구체|That gave me a real sense of accomplishment.
+마무리|In the future, I'd like to lead bigger projects and work with people from other countries, and that's one reason I'm studying English now.
+?감정|Tell me about a time when you felt proud of your work or your studies.|일이나 공부에서 뿌듯했던 때를 말해 주세요.|first presentation → 50 people → practiced on phone → question at end
+답|One moment that comes to mind is my first big presentation at work.
+구체|I had to speak in front of about fifty people, and I was terrified, because I'm not naturally good at public speaking.
+구체|So for two weeks, I practiced every night and recorded myself on my phone.
+구체|At first, it was painful to listen to, but I slowly fixed the parts where I was speaking too fast.
+구체|On the day of the presentation, I was nervous for the first minute, but then everything went smoothly, and people even asked questions at the end.
+마무리|I felt proud, not because it was perfect, but because my preparation had really paid off.
+?의견|When choosing a job, is salary more important than enjoying the work? Why?|직업을 고를 때 급여가 즐거움보다 중요할까요?|enjoyment, if basic pay → 8 hours a day → friend quit → both matter
+답|I'd say enjoying the work is more important, as long as the salary covers your basic needs.
+이유|We spend at least eight hours a day at work, so if you hate it, that feeling follows you home.
+구체|A good friend of mine had a very high-paying job at a bank, but he was exhausted and unhappy all the time.
+구체|Two years ago, he moved to a smaller company that pays less, and now he has the energy to see his friends and exercise.
+양보|Of course, I'm not saying money doesn't matter, because worrying about bills is stressful, too.
+마무리|But once you have enough, I think a job you like makes a much bigger difference.
+?예측|Do you think working from home will become more common in the future? Why?|재택근무가 앞으로 더 흔해질까요?|yes, but mix → saves commute → companies save rent → new staff need office
+답|Yes, I think it will become more common, but probably as part of a mixed schedule.
+이유|It has clear benefits for both sides.
+구체|Workers save time, and companies can rent smaller offices.
+구체|In my case, working from home just one day a week saves me almost two hours, and I use that time to exercise and cook a proper dinner.
+양보|But I don't think offices will disappear completely.
+구체|When a new person joined our team last year, it was much easier to train her face to face, because she could ask small questions right away.
+마무리|So my guess is that most people will work at home two or three days a week, and meet in person for the rest.
+@health|운동과 건강|You have volunteered for a study about exercise and healthy habits.|거창한 운동보다 '작게 시작 → 꾸준히' 이야기가 말하기도 쉽고 설득력 있습니다.
++stay in shape|건강한 몸을 유지하다
++clear my head|머리를 식히다
++build it into my day|일과에 자연스럽게 넣다
+?경험|What do you usually do to stay healthy?|건강을 위해 보통 무엇을 하나요?|walk more → get off early → stairs → sleep by 11:30
+답|I don't do anything extreme, but I try to build small healthy habits into my day.
+구체|The main one is walking.
+구체|I get off the bus one stop early, so I walk for about fifteen minutes before work, and I take the stairs instead of the elevator.
+구체|On weekends, I usually go for a longer walk along the river with a friend.
+이유|I prefer this to going to the gym, because I've joined a gym three times, and I quit after a month every time.
+구체|I also try to go to bed before eleven thirty, since I get sick easily when I don't sleep enough.
+마무리|None of these things are difficult, and that's exactly why I've been able to keep doing them.
+?감정|Do you prefer exercising alone or with other people? Why?|혼자 운동하는 게 좋나요, 함께하는 게 좋나요?|with others → no excuses → badminton → coffee after → alone when stressed
+답|In general, I prefer exercising with other people, because it's much harder to make excuses.
+구체|I play badminton with three coworkers every Wednesday after work.
+구체|Some days I'm tired and I just want to go home, but I know they're waiting for me, so I go anyway.
+구체|And once we start playing, I always feel better.
+이유|It's also a nice way to get to know people, since we usually have coffee together after the game.
+양보|The only time I like to be alone is when I'm stressed, and then I'll go for a slow run to clear my head.
+마무리|But for staying motivated, having a group definitely works best for me.
+?의견|Some people think schools should spend more time on physical education. Do you agree?|학교가 체육 시간을 늘려야 한다는 데 동의하나요?|agree → sit all day → focus → my PE class → enjoyable, not graded
+답|Yes, I agree with that, because most students sit at a desk for the whole day.
+이유|Exercise isn't only good for the body, it also helps people concentrate.
+구체|When I was in high school, our math class was right after P.E. on Tuesdays, and I remember being much more awake in that class than on other days.
+구체|Another point is that children who find a sport they like often keep doing it as adults.
+양보|However, I don't think schools should focus on competition or grades, because that makes some students hate sports.
+마무리|So I'd support more hours, but with more variety, like dancing, hiking, or yoga, so everyone can enjoy something.
+?제안|Should companies encourage their employees to exercise? What could they do?|회사가 직원에게 운동을 장려해야 할까요? 무엇을 할 수 있을까요?|encourage, not force → fewer sick days → lunch longer → choice
+답|I think companies should encourage it, but they shouldn't force anyone.
+이유|Healthy employees take fewer sick days and have more energy, so it's good for the company as well.
+구체|One simple thing they could do is give people a slightly longer lunch break.
+구체|My company tried this last year, and we got an extra thirty minutes twice a week.
+구체|A lot of us started walking in the park nearby, and I noticed that the afternoon felt much shorter.
+구체|Another idea would be to pay for part of a gym membership.
+마무리|But I think it has to be a choice, because some people have health problems or just want to rest, and that should be respected.
+@travel|여행|You are taking part in an interview about travel experiences.|한 여행지를 정해 날씨·음식·사람 세 디테일만 준비해도 네 문항 모두에 쓸 수 있습니다.
++off the beaten path|잘 알려지지 않은 곳의
++what stood out to me was|가장 인상 깊었던 것은
++get out of my comfort zone|익숙한 곳을 벗어나다
+?경험|Tell me about a place you have visited that you remember well.|기억에 남는 여행지를 말해 주세요.|small island → ferry → rented bikes → grandmother's soup
+답|A place I remember really well is a small island I visited with my family two summers ago.
+구체|We took a ferry for about an hour, and when we arrived, there were almost no cars, so we rented bicycles and rode along the coast.
+구체|What stood out to me was how quiet it was.
+구체|All we could hear was the wind and the waves.
+구체|For lunch, we went to a tiny restaurant run by an older woman, and she gave us extra soup because she said we looked hungry.
+마무리|We only stayed for one night, but I still think about it a lot, because it was the first time in months that I had completely forgotten about work.
+?감정|Do you prefer to travel alone or with others? Why?|혼자 여행이 좋나요, 함께가 좋나요?|with one friend → share moments → split tasks → solo OK for short
+답|I prefer traveling with one close friend, rather than alone or in a big group.
+이유|For me, a trip is more fun when I can share it with someone.
+구체|When something funny happens, like getting on the wrong train, it becomes a story we can laugh about for years.
+구체|It's also practical, because we can split the work.
+구체|My friend is good at finding restaurants, and I take care of the tickets and maps.
+양보|I have tried traveling alone, and I liked the freedom, but the evenings felt a little lonely.
+마무리|And with a big group, it takes forever to decide anything, so I think two people is the perfect number.
+?의견|Is it better to visit famous places or places that few tourists know about? Why?|유명한 곳이 나을까요, 덜 알려진 곳이 나을까요?|lesser known → real daily life → market town → one famous spot OK
+답|Personally, I think it's better to visit places that are a little off the beaten path.
+이유|Famous spots are often so crowded that you spend more time waiting in line than enjoying the view.
+구체|In a less popular place, you can see how people really live.
+구체|For example, on one trip, I skipped a famous tower and went to a small market town instead.
+구체|I talked with a man who sold bread there, and he told me about the history of his family's shop.
+구체|I've forgotten many monuments, but I still remember him.
+양보|Of course, if it's your first visit to a country, it makes sense to see one or two famous places.
+마무리|I just wouldn't fill the whole trip with them.
+?제안|Should popular tourist cities limit the number of visitors? Why or why not?|인기 관광 도시가 방문객 수를 제한해야 할까요?|yes, busiest places → residents → booking system → spread out
+답|I think they should, at least for the busiest places and the busiest seasons.
+이유|When too many people come at once, it hurts the residents, because prices go up and the streets are always packed.
+구체|It isn't great for visitors, either.
+구체|I once went to a famous temple during a holiday, and it was so full that I couldn't even stop to take a picture.
+구체|A good solution would be a booking system, where only a certain number of people can enter each hour.
+양보|I know some businesses might worry about losing money.
+마무리|But if visitors are spread out over the year, I think the city can still earn enough, and everyone will have a better experience.
+@food|음식과 식생활|You have agreed to answer some questions for a study about food and eating habits.|맛 형용사(savory, crispy, rich) 두 개와 '누구와 먹었나'를 넣으면 풍부해집니다.
++comfort food|마음이 편해지는 음식
++from scratch|처음부터 직접 (만들다)
++eat out / order in|외식하다 / 시켜 먹다
+?경험|What is a meal that you really enjoy? Please describe it.|정말 좋아하는 식사를 묘사해 주세요.|kimchi stew → sour, spicy → rice, egg → rainy day → mother
+답|A meal I really enjoy is kimchi stew, which is a very common dish in Korea.
+구체|It's made with kimchi, pork, and tofu, and it's spicy and a little sour at the same time.
+구체|You eat it with a bowl of hot rice, and I like to have a fried egg on the side.
+이유|For me, it's the perfect comfort food, especially on a rainy day.
+구체|My mother used to make a big pot of it on Sundays, and the whole apartment would smell amazing.
+구체|Now I cook it myself about once a week.
+마무리|It's never exactly as good as hers, but every time I eat it, it reminds me of sitting around the table with my family.
+?감정|Do you enjoy cooking for yourself? Why or why not?|직접 요리하는 것을 즐기나요?|weekend yes → relaxing, hands → weekday no time → batch cook
+답|I do, but mostly on weekends, when I'm not in a hurry.
+이유|I find cooking relaxing, because I have to focus on my hands and I stop thinking about work.
+구체|Last Sunday, for example, I made pasta sauce from scratch, and it took me almost two hours.
+구체|It wasn't fancy, but I had some music on, and I really enjoyed the whole process.
+양보|Weekdays are a different story.
+구체|I usually get home after seven, and the last thing I want to do is wash dishes.
+마무리|So what I do is cook a lot of food on Sunday and put it in the freezer, and that way I can eat well during the week without much effort.
+?의견|Do you think people today eat less healthily than people in the past? Why?|요즘 사람들은 과거보다 건강하지 않게 먹을까요?|in some ways → busy, delivery → more knowledge → choice is ours
+답|In some ways, yes, I think they do, and the main reason is that people are too busy.
+구체|When you get home late, it's so easy to order fried chicken on your phone instead of making a meal.
+구체|I'm guilty of this myself, and there are weeks when I order in three or four times.
+구체|My grandparents didn't have that option, so they ate simple food, mostly rice, fish, and vegetables.
+양보|On the other hand, we know much more about nutrition today, and we can buy fresh fruit all year round.
+마무리|So I think we actually have better choices than people in the past, but we don't always make them.
+?제안|Should schools teach children how to cook? Why or why not?|학교에서 요리를 가르쳐야 할까요?|yes → life skill → noodles in college → math, health too → simple dishes
+답|Yes, I think it would be a great idea, because cooking is a skill that everyone needs.
+구체|When I started living alone in college, the only thing I could make was instant noodles, and I ate them almost every day for a month.
+구체|I felt terrible, and I had to learn everything from the internet.
+이유|If I had learned a few basic dishes at school, I would have saved a lot of money and been healthier.
+구체|Cooking also teaches other things, like measuring, planning, and working as a team.
+양보|Some parents might worry about safety, but children can start with simple things, like salads or sandwiches.
+마무리|Even one class a week would make a real difference.
+@friends|친구와 인간관계|You are being interviewed for a study about friendship and social life.|친구 한 명을 정해 두세요. 만난 계기, 성격, 최근 일화 하나면 네 문항이 해결됩니다.
++we hit it off right away|만나자마자 잘 통했다
++keep in touch|연락하고 지내다
++be there for someone|곁에서 힘이 되어 주다
+?경험|Can you tell me about a close friend and how you met?|친한 친구와 만난 계기를 말해 주세요.|college dorm → broken heater → opposite personalities → still meet monthly
+답|One of my closest friends is someone I met in my first year of college.
+구체|We lived on the same floor of the dorm, and one night the heating broke, so everybody came out to the hallway to complain.
+구체|He had a pot of hot tea and started sharing it with people he didn't even know, and we hit it off right away.
+이유|We're actually very different, because he's outgoing and I'm pretty quiet, but I think that's why we get along so well.
+구체|He gets me to try new things, and I help him slow down.
+마무리|It's been more than ten years now, and we still have dinner together about once a month, no matter how busy we are.
+?감정|How do you usually spend time with your friends, and what do you enjoy about it?|친구들과 보통 어떻게 시간을 보내고, 무엇이 좋나요?|dinner, walk → no planning → honest talk → movie night in
+답|We usually keep it simple and just have dinner somewhere, then go for a walk.
+이유|What I enjoy most isn't the activity itself, it's being able to talk honestly.
+구체|At work, I have to be careful about what I say, but with my friends, I can complain, make bad jokes, and be myself.
+구체|A few weeks ago, I was worried about a mistake I had made, and after an hour of talking and laughing, it didn't seem so serious anymore.
+구체|When the weather is bad, we get together at someone's place, order food, and watch a movie.
+마무리|I always go home feeling lighter, even if we haven't done anything special.
+?의견|Is it better to have a few close friends or many friends? Why?|소수의 친한 친구와 많은 친구 중 무엇이 나을까요?|few close → time is limited → moved house, 2 came → acquaintances useful too
+답|I believe it's better to have a few close friends, mainly because real friendship takes time.
+이유|If you have a hundred friends, you can't really know what's happening in their lives.
+구체|I noticed this when I moved to a new apartment last year.
+구체|I have hundreds of contacts on my phone, but the people who actually came to help me carry boxes were my two best friends, and they didn't even complain.
+양보|I'm not saying it's bad to know a lot of people, because that can be helpful for your career.
+마무리|But when life gets difficult, you need someone who will really be there for you, and a few people like that are enough.
+?의견|Do you think it is harder to make friends as an adult? What can people do about it?|어른이 되면 친구 사귀기가 더 어려울까요? 어떻게 하면 될까요?|yes → no shared daily life → same faces regularly → pottery class → be first
+답|Yes, I think it's definitely harder, because adults don't have as much time together.
+이유|At school, you see the same people every day, so friendships just happen naturally.
+구체|After you start working, you have to make an effort.
+구체|What worked for me was joining a pottery class that met every Saturday.
+구체|In the first few weeks, we only talked about clay, but because I kept seeing the same faces, we slowly became friends, and now we even travel together.
+마무리|So my advice would be to find a regular activity, not just a one-time event, and don't be afraid to be the first person to say, let's get some coffee.
+@media|독서와 여가|You have agreed to participate in a research study about reading and entertainment.|작품 줄거리는 한 문장이면 됩니다. 나머지는 '왜 좋았고 나에게 무엇이 바뀌었나'에 쓰세요.
++I'm really into|~에 푹 빠져 있다
++I couldn't put it down|손에서 놓을 수 없었다
++unwind|긴장을 풀고 쉬다
+?경험|What do you like to do in your free time?|여가 시간에 무엇을 하나요?|mystery novels → train, bed → guess the ending → 2 books a month
+답|In my free time, I'm really into reading, especially mystery novels.
+이유|I like them because they keep my brain busy in a fun way.
+구체|While I'm reading, I try to guess who did it, and I'm almost always wrong, but that's part of the fun.
+구체|I usually read for about twenty minutes in bed, and it helps me unwind after a long day.
+구체|Last month, I started a book on a Friday night, and I couldn't put it down, so I was still reading at two in the morning.
+구체|I finish about two books a month these days.
+마무리|It may not sound like much, but it's a hobby that I can enjoy anywhere, and it costs almost nothing.
+?감정|Do you prefer watching movies at home or at a movie theater? Why?|영화는 집과 극장 중 어디서 보는 게 좋나요?|theater → no distractions → shared reaction → home for old movies
+답|If it's a movie I really care about, I prefer going to the theater.
+이유|The main reason is that I can't get distracted there.
+구체|At home, I stop the movie to answer a message or get a snack, and sometimes I don't even finish it.
+구체|In the theater, my phone is off and the sound is all around me, so I feel like I'm inside the story.
+구체|I also love it when the whole audience laughs or jumps at the same moment.
+양보|That being said, tickets have become pretty expensive, so I can't go every week.
+마무리|For lighter movies, or ones I've already seen, my couch is perfectly fine.
+?의견|Some people say that printed books are better than electronic books. What do you think?|종이책이 전자책보다 낫다는 의견을 어떻게 생각하나요?|different uses → e-book for commute → paper for deep reading → notes in margin
+답|I can see why people say that, but I think each one is useful in a different situation.
+구체|When I'm commuting, an electronic book is much better, because I can hold it with one hand and carry a whole library in my bag.
+구체|I can also look up a word just by touching it.
+양보|But when I have to study something seriously, I still choose paper.
+이유|I like writing notes on the page, and I remember where I saw an important idea, for example, at the bottom of the left side.
+구체|I can't do that as easily on a screen.
+마무리|So instead of choosing one, I use e-books for fun and printed books when I really need to concentrate.
+?제안|Do you think governments should spend money on public libraries even though so much information is online?|온라인 정보가 많아도 정부가 공공 도서관에 돈을 써야 할까요?|yes → not just books → neighbor's kids → equal access → modern services
+답|Yes, I do, because a library is much more than a place to store books.
+이유|First of all, not everyone has a computer or a quiet room at home.
+구체|In my neighborhood, I often see students doing homework at the library until it closes, and older people taking free classes on how to use a smartphone.
+구체|For them, it's a place to learn and also to meet other people.
+이유|Another reason is that online information isn't always reliable, and librarians can help you find good sources.
+양보|I do think libraries need to change with the times, for example, by lending more digital books.
+마무리|But that's a reason to invest in them, not to close them.

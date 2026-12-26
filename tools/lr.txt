@@ -1,0 +1,80 @@
+@library|도서관 신입 도우미|A librarian is training you to help visitors at the front desk.|af_heart|can은 약하게 [kən], can't는 끝을 끊어 강하게. 마지막 문장의 which are처럼 덧붙는 절은 음을 낮춰 이어 말합니다.
+Welcome to the main library.|중앙 도서관에 오신 것을 환영합니다.
+You can return books at this counter.|이 카운터에서 책을 반납할 수 있습니다.
+Quiet study rooms are / on the third floor.|조용한 스터디룸은 3층에 있습니다.
+Please show your student card / before borrowing a laptop.|노트북을 빌리기 전에 학생증을 보여 주세요.
+If the book is checked out, / we can request a copy / from another branch.|책이 대출 중이면 다른 분관에 요청해 드릴 수 있습니다.
+Group rooms can be reserved online / up to two weeks in advance, / but only for three hours.|그룹실은 2주 전부터 온라인 예약이 가능하지만 3시간까지만입니다.
+Visitors who need help with research / should make an appointment with a librarian, / which usually takes less than a minute.|자료 조사에 도움이 필요한 방문객은 사서와 약속을 잡아야 하며, 보통 1분도 걸리지 않습니다.
+@lab|화학 실험실 안전 교육|A lab manager is explaining the safety rules to new assistants.|am_michael|gloves, goggles, chemicals의 복수 -s를 빠뜨리기 쉽습니다. 어미 하나도 정확히 반복해야 만점입니다.
+Always wear your safety goggles.|항상 보안경을 착용하세요.
+Fresh gloves are in the top drawer.|새 장갑은 맨 위 서랍에 있습니다.
+Never leave a burner / on without supervision.|지켜보는 사람 없이 버너를 켜 두지 마세요.
+Label every container clearly / before you put it away.|모든 용기는 치우기 전에 분명하게 라벨을 붙이세요.
+If any liquid spills on the floor, / tell the supervisor right away.|바닥에 액체가 쏟아지면 즉시 감독자에게 알리세요.
+Used chemicals should be poured / into the marked bottles, / not down the sink.|사용한 화학 물질은 싱크대가 아니라 표시된 병에 부어야 합니다.
+Before leaving the lab each evening, / please check that all the equipment / has been turned off and the windows are locked.|매일 저녁 실험실을 나가기 전에 모든 장비가 꺼지고 창문이 잠겼는지 확인해 주세요.
+@gym|캠퍼스 체육관 안내|A fitness center manager is teaching you how to welcome new members.|af_bella|towel, locker의 l과 r을 구분하세요. sign up for는 '사이넙퍼'처럼 한 덩어리로 붙여 읽습니다.
+The gym opens at six.|체육관은 6시에 엽니다.
+Clean towels are next to the lockers.|깨끗한 수건은 사물함 옆에 있습니다.
+Please wipe down the machines / after each use.|기구는 사용할 때마다 닦아 주세요.
+You can sign up for / a free class on our website.|웹사이트에서 무료 수업을 신청할 수 있습니다.
+The swimming pool is closed / on Monday mornings for cleaning.|수영장은 월요일 오전에 청소로 문을 닫습니다.
+If you have never lifted weights before, / one of our trainers / will be happy to help you.|웨이트를 해 본 적이 없다면 트레이너가 기꺼이 도와드립니다.
+Members are allowed to bring one guest per week, / as long as the guest signs in / and shows a valid form of identification.|회원은 일주일에 손님 한 명을 데려올 수 있으며, 손님은 이름을 적고 유효한 신분증을 보여야 합니다.
+@museum|자연사 박물관 가이드|A museum director is preparing you to lead a short tour.|bf_emma|영국식 발음 세트입니다. 숫자와 연대(million, hundred)는 강하고 또렷하게 말합니다.
+The tour begins in the main hall.|투어는 중앙 홀에서 시작합니다.
+Please do not touch the displays.|전시물을 만지지 말아 주세요.
+Photographs are allowed, / but without a flash.|사진 촬영은 되지만 플래시는 안 됩니다.
+The dinosaur skeleton on your left / is almost completely original.|왼쪽의 공룡 골격은 거의 전부 진품입니다.
+These tools were made by people / who lived here thousands of years ago.|이 도구들은 수천 년 전 이곳에 살던 사람들이 만들었습니다.
+Children can handle real fossils / in the discovery room, / which is just past the elevators.|어린이는 엘리베이터 바로 지나 있는 체험실에서 진짜 화석을 만져 볼 수 있습니다.
+Although the ocean gallery is being repaired this month, / you can still watch the short film / about deep sea animals upstairs.|이번 달에 해양 전시실은 보수 중이지만, 위층에서 심해 동물에 관한 단편 영화를 볼 수 있습니다.
+@dorm|기숙사 입주 안내|A residence hall coordinator is showing you how to greet new students.|am_michael|roommate, front desk, move out처럼 자음이 겹치는 곳은 앞 자음을 터뜨리지 말고 멈췄다 넘어갑니다.
+Here is your room key.|여기 방 열쇠입니다.
+The laundry room is in the basement.|세탁실은 지하에 있습니다.
+Your roommate arrived / about an hour ago.|룸메이트는 한 시간쯤 전에 도착했습니다.
+Packages can be picked up / at the front desk after noon.|택배는 정오 이후 프런트에서 찾을 수 있습니다.
+If something in your room is broken, / please fill out a repair form online.|방에 고장 난 것이 있으면 온라인 수리 신청서를 작성해 주세요.
+Quiet hours start at eleven on weeknights, / so please keep your music low / after that.|평일 정숙 시간은 11시부터이니 그 뒤에는 음악 소리를 줄여 주세요.
+Everyone is expected to attend the welcome meeting tonight, / where we will explain the fire safety rules / and answer any questions you have.|오늘 밤 환영 모임에 모두 참석해야 하며, 화재 안전 수칙을 설명하고 질문에 답해 드립니다.
+@garden|식물원 자원봉사|A garden supervisor is training you to guide weekend visitors.|af_heart|path, months의 th는 혀끝을 살짝 내밀어 냅니다. 긴 문장은 쉼표에서 짧게 숨을 쉬세요.
+Please stay on the path.|길을 벗어나지 말아 주세요.
+The rose garden is behind the café.|장미 정원은 카페 뒤에 있습니다.
+Most of these trees / were planted by students.|이 나무들은 대부분 학생들이 심었습니다.
+The greenhouse is kept warm / for our tropical plants.|온실은 열대 식물을 위해 따뜻하게 유지됩니다.
+You are welcome to sit on the grass, / but please take your trash with you.|잔디에 앉아도 되지만 쓰레기는 가져가 주세요.
+The best time to see the butterflies / is early afternoon, / when the sun is strongest.|나비를 보기 가장 좋은 때는 햇볕이 가장 강한 이른 오후입니다.
+Some of the flowers in this section only open at night, / so we offer special evening tours / during the summer months.|이 구역의 일부 꽃은 밤에만 피기 때문에 여름철에는 특별 야간 투어를 운영합니다.
+@cafe|학생 식당 아르바이트|A dining hall manager is explaining how to serve customers.|af_bella|vegetables는 3음절 [véʤtəblz]. fresh, fruit의 f는 윗니로 아랫입술을 살짝 물고 냅니다.
+Lunch is served until two.|점심은 2시까지 제공합니다.
+The soup of the day is tomato.|오늘의 수프는 토마토입니다.
+Fresh fruit and salads / are by the window.|신선한 과일과 샐러드는 창가에 있습니다.
+Please ask customers / whether they have any food allergies.|손님에게 음식 알레르기가 있는지 물어봐 주세요.
+Students can pay with cash, / a card, or their meal plan.|학생은 현금, 카드, 식권 플랜으로 결제할 수 있습니다.
+When the line gets long, / open the second register / and call me for help.|줄이 길어지면 두 번째 계산대를 열고 저를 불러 주세요.
+Any vegetables that have not been sold by closing time / are donated to a local shelter, / so please don't throw them away.|마감까지 팔리지 않은 채소는 지역 쉼터에 기부하니 버리지 말아 주세요.
+@bike|캠퍼스 자전거 대여|A coworker is showing you how to rent bicycles to students.|am_fenrir|helmet의 l, brakes의 -s 끝소리까지 확인하세요. unless, instead 같은 연결어가 자주 빠집니다.
+Helmets are free to borrow.|헬멧은 무료로 빌릴 수 있습니다.
+Check the brakes before every ride.|탈 때마다 브레이크를 점검하세요.
+Bikes must be returned / before it gets dark.|자전거는 어두워지기 전에 반납해야 합니다.
+You can adjust the seat / by turning this small handle.|이 작은 손잡이를 돌려 안장을 조절할 수 있습니다.
+There is no late fee / unless you keep the bike overnight.|자전거를 하룻밤 넘기지 않으면 연체료는 없습니다.
+If you get a flat tire, / call the number on the frame / instead of fixing it yourself.|타이어가 펑크 나면 직접 고치지 말고 프레임에 적힌 번호로 전화하세요.
+We recommend taking the river path to the science campus, / because it is much safer than the main road, / especially during rush hour.|과학 캠퍼스로 갈 때는 강변길을 추천합니다. 특히 출퇴근 시간에는 큰길보다 훨씬 안전합니다.
+@helpdesk|IT 헬프데스크|A technician is training you to answer calls from students and staff.|bf_emma|영국식 발음 세트입니다. password, account 같은 명사는 앞이나 뒤 강세를 정확히 지키세요.
+How can I help you today?|오늘 무엇을 도와드릴까요?
+Try restarting your computer first.|먼저 컴퓨터를 다시 시작해 보세요.
+Your new password must have / at least twelve characters.|새 비밀번호는 최소 열두 자여야 합니다.
+Never share your account information / with anyone by email.|이메일로 누구에게도 계정 정보를 알려 주지 마세요.
+The wireless network may be slow / while we are updating the system.|시스템을 업데이트하는 동안 무선 인터넷이 느릴 수 있습니다.
+If the problem happens again, / write down the error message / and bring your laptop to our office.|문제가 다시 생기면 오류 메시지를 적어서 노트북을 사무실로 가져오세요.
+The software you are looking for is free for all students, / but you will need to connect to the campus network / the first time you install it.|찾으시는 소프트웨어는 모든 학생에게 무료지만, 처음 설치할 때는 교내 네트워크에 연결해야 합니다.
+@theater|대학 극장 안내원|A theater manager is preparing volunteers for opening night.|am_fenrir|seats와 sits, late와 let의 모음 길이를 구분하세요. have been은 '해빈'처럼 약하게 붙습니다.
+The doors open at seven.|문은 7시에 엽니다.
+May I see your ticket, please?|표를 보여 주시겠어요?
+Your seats are in the second row, / near the center.|좌석은 두 번째 줄 가운데 쪽입니다.
+Please turn off your phone / before the show begins.|공연이 시작되기 전에 휴대전화를 꺼 주세요.
+Guests who arrive late / have to wait until the first break.|늦게 온 관객은 첫 휴식 시간까지 기다려야 합니다.
+Drinks are not allowed inside, / but you can leave them / on the table by the entrance.|음료는 안으로 가져갈 수 없지만 입구 옆 탁자에 둘 수 있습니다.
+After the performance has ended, / the actors will come out to the lobby / to meet the audience and sign programs.|공연이 끝나면 배우들이 로비로 나와 관객을 만나고 프로그램에 사인해 줍니다.
